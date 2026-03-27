@@ -1,0 +1,356 @@
+{
+  "common": {
+    "dashboard": "Tablero",
+    "insights": "Estadísticas",
+    "library": "Biblioteca",
+    "settings": "Ajustes",
+    "seeAll": "Ver Todo",
+    "see_all": "Ver Todo",
+    "appName": "LifeSpan",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "delete_all": "Eliminar Todo",
+    "done": "Hecho",
+    "reset": "(Restablecer)",
+    "remaining": "Restante",
+    "logs": "Registros",
+    "interval": "Intervalo",
+    "lifeRemaining": "Vida Restante",
+    "latest": "Más reciente",
+    "viewAsset": "Ver activo",
+    "goBack": "Volver",
+    "entry": "Entrada",
+    "entries": "Entradas",
+    "maintenance": "Mantenimiento",
+    "across": "en",
+    "all": "Todo",
+    "of": "de",
+    "avg": "Prom.",
+    "target": "objetivo",
+    "item": "artículo",
+    "days": "días",
+    "totalLogs": "Registros Totales",
+    "history": "Historial"
+  },
+  "subscription": {
+    "title": "LifeSpan Premium",
+    "subtitle": "Desbloquea el seguimiento ilimitado de activos y mantén todo tu ecosistema funcionando sin problemas para siempre.",
+    "features": {
+      "unlimited": "Activos Ilimitados",
+      "unlimitedDesc": "Rastrea tantos electrodomésticos, vehículos y artículos del hogar como necesites.",
+      "lifetime": "Acceso de por Vida",
+      "lifetimeDesc": "Paga una vez y disfruta de las funciones premium para siempre. Sin suscripciones.",
+      "noAds": "Sin Publicidad",
+      "noAdsDesc": "Disfruta de una experiencia limpia y enfocada sin ninguna interrupción."
+    },
+    "oneTimePurchase": "COMPRA ÚNICA",
+    "noRecurring": "Sin cargos recurrentes. Nunca.",
+    "unlockNow": "Desbloquear por {{price}}",
+    "restore": "Restaurar Compras",
+    "successTitle": "¡Bienvenido a Premium!",
+    "successMessage": "Tu compra de Premium de por Vida fue exitosa. ¡Disfruta del seguimiento ilimitado!",
+    "errorTitle": "Compra Fallida",
+    "errorMessage": "Algo salió mal con tu compra. Por favor, inténtalo de nuevo.",
+    "restoreSuccessTitle": "Compras Restauradas",
+    "restoreSuccessMessage": "Tu acceso Premium ha sido restaurado con éxito.",
+    "restoreFailTitle": "No se encontró Premium",
+    "restoreFailMessage": "No pudimos encontrar una compra Premium activa para tu cuenta.",
+    "activeText": "Acceso de por vida activo",
+    "freeText": "Límite de 2 activos",
+    "freeTier": "Nivel Gratis",
+    "upgrade": "Mejorar"
+  },
+  "rateUs": {
+    "title": "¿Disfruta de LifeSpan?",
+    "description": "Tómese un momento para calificarnos en {{store}}. ¡Sus comentarios nos ayudan a mejorar!",
+    "rateNow": "Calificar Ahora",
+    "later": "Recordarme Más Tarde",
+    "noThanks": "No, gracias",
+    "stores": {
+      "ios": "App Store",
+      "android": "Google Play Store"
+    }
+  },
+  "splash": {
+    "steps": {
+      "initializing": "Inicializando ecosistemas...",
+      "calibrating": "Calibrando horarios...",
+      "synchronizing": "Sincronizando datos...",
+      "ready": "Listo."
+    },
+    "tagline": "Rastrea todo lo que importa"
+  },
+  "dashboard": {
+    "accessibility": {
+      "notifications": "Notificaciones",
+      "resetFilter": "Restablecer filtro",
+      "seeAllInsights": "Ver todas las estadísticas",
+      "addAsset": "Agregar activo"
+    },
+    "emptyState": {
+      "title": "Aún no hay activos",
+      "subtitle": "Comience a rastrear el mantenimiento de su hogar agregando su primer activo.",
+      "actionLabel": "Empezar"
+    },
+    "morning": "Buenos días",
+    "afternoon": "Buenas tardes",
+    "evening": "Buenas noches",
+    "night": "Buenas noches",
+    "ecosystemHealth": "Salud del Ecosistema",
+    "score": "Puntaje",
+    "status": {
+      "optimal": "Óptimo",
+      "stable": "Estable",
+      "needsCare": "Requiere Cuidado"
+    },
+    "allHealthy": "Todos los activos rastreados funcionan sin problemas hoy.",
+    "itemsRequireAttention_one": "{{count}} elemento requiere su atención pronto.",
+    "itemsRequireAttention_other": "{{count}} elementos requieren su atención pronto.",
+    "stats": {
+      "totalAssets": "Activos Totales",
+      "needAttention": "Necesita Atención",
+      "critical": "Crítico"
+    },
+    "filter": {
+      "yourAssets": "Sus Activos",
+      "criticalIssues": "Problemas Críticos",
+      "needsAttention": "Necesita Atención"
+    },
+    "alerts": {
+      "bellCritical": "Recordatorio: {{count}} elementos están en estado crítico y necesitan mantenimiento inmediato.",
+      "bellHealthy": "Todos los sistemas están sanos actualmente. No se requiere acción inmediata."
+    }
+  },
+  "settings": {
+    "preferences": "PREFERENCIAS",
+    "appearance": {
+      "title": "Apariencia",
+      "light": "Claro",
+      "dark": "Oscuro",
+      "system": "Sistema"
+    },
+    "overview": "Resumen",
+    "activeItems": "Artículos Activos",
+    "totalLogs": "Registros Totales",
+    "notifications": {
+      "title": "Notificaciones",
+      "on": "Notificaciones Activadas",
+      "off": "Notificaciones Desactivadas",
+      "onSub": "Recibirá recordatorios",
+      "offSub": "Recordatorios desactivados",
+      "remindMe": "Recordarme",
+      "remindMeSub": "{{count}} día antes del vencimiento",
+      "remindMeSub_other": "{{count}} días antes del vencimiento",
+      "remindMeModal": "Recordarme antes"
+    },
+    "about": {
+      "title": "Acerca de la Aplicación",
+      "version": "Versión",
+      "rate": "Calificar LifeSpan",
+      "privacy": "Política de Privacidad",
+      "terms": "Términos de Servicio"
+    },
+    "dangerZone": {
+      "title": "Zona de Peligro",
+      "wipe": "Limpiar Datos Locales",
+      "wipeSub": "Borrar todo el historial de activos"
+    },
+    "rateAlert": {
+      "title": "¿Disfruta de LifeSpan?",
+      "message": "¡Sus comentarios nos ayudan a crecer y mejorar la aplicación!",
+      "later": "Quizás Más Tarde",
+      "rate": "Calificar Aplicación"
+    },
+    "clearAlert": {
+      "title": "Borrar Todos los Datos",
+      "message": "Esto borrará permanentemente todos sus activos y el historial. Esto no se puede deshacer."
+    }
+  },
+  "analytics": {
+    "systemPerformance": "Rendimiento del Sistema",
+    "title": "Aperçus",
+    "description": "Análisis en tiempo real de sus ciclos de mantenimiento y métricas predictivas.",
+    "overallEfficiency": "Eficiencia general",
+    "aggregateHealth": "Puntuación de salud global de todos los activos",
+    "riskFactors": "Factores de riesgo",
+    "criticalInterventions_one": "{{count}} intervención crítica detectada",
+    "criticalInterventions_other": "{{count}} intervenciones críticas detectadas",
+    "critical": "Critical",
+    "preventiveCoverage": "Cobertura preventiva",
+    "preventiveSub": "Activos con >50% de salud",
+    "coverage": "COBERTURA",
+    "assetLongevity": "Longevidad de activos",
+    "predictedExtension": "Extensión de vida esperada",
+    "health": "Salud",
+    "maintenancePipeline": "Línea de Mantenimiento",
+    "viewSchedule": "Ver el horario competo",
+    "highPriority": "● ALTA PRIORIDAD - INMINENTE",
+    "mediumPriority": "● MEDIA PRIORIDAD - PRÓXIMA",
+    "noImminent": "No hay tareas inminentes.",
+    "noUpcoming": "No hay próximas tareas.",
+    "dueIn": "Abono en {{count}} dias",
+    "dueIn_one": "En {{count}} dia",
+    "dueIn_other": "En {{count}} dias",
+    "vs30DaysAgo": "vs hace 30 días",
+    "byCategory": "Por Categoría",
+    "efficiencyDescription": "Basado en el historial",
+    "seeAll": "Ver Todo",
+    "pipelineDue7Days": "VENCE EN 7 DÍAS",
+    "pipelineDue30Days": "VENCE EN 8–30 DÍAS",
+    "nothingCritical": "Nada crítico pendiente",
+    "nothingUpcoming": "Nada pendiente en 30 días",
+    "noDataTitle": "Sin datos aún",
+    "noDataSubtitle": "Agrega tu primer activo para ver análisis aquí.",
+    "addAsset": "+ Agregar activo"
+  },
+  "history": {
+    "title": "La Bóveda",
+    "subtitle": "Historial de mantenimiento",
+    "searchPlaceholder": "Buscar historial...",
+    "activityHeatmap": "Mapa de calor de actividad",
+    "noLogsTitle": "Sin registros",
+    "noLogsSubtitle": "Su historial aparecerá aquí",
+    "logHistory": "Historial de Registros",
+    "thisMonth": "Este Mes",
+    "monthlyActivity": "Actividad Mensual",
+    "logsPerMonth": "Registros por mes",
+    "logFeed": "Feed de Registros",
+    "consistency": "Consistencia",
+    "noMatchingLogs": "Sin registros coincidentes",
+    "tryDifferentSearch": "Intenta una búsqueda o filtro diferente",
+    "deleteLogTitle": "Eliminar Registro",
+    "deleteLogMessage": "¿Eliminar esta entrada de mantenimiento para \"{{name}}\"?"
+  },
+  "privacyPolicy": {
+    "title": "Política de privacidad",
+    "heroTitle": "Tus datos, tu privacidad",
+    "heroDesc": "LifeSpan está diseñado con una filosofía de \"Local Primero\". Creemos que tus registros de mantenimiento y los datos de tus activos te pertenecen.",
+    "s1Title": "1. Almacenamiento de datos",
+    "s1Desc": "Todos los datos de activos y registros de mantenimiento se almacenan localmente en su dispositivo. LifeSpan no sube sus datos personales a servidores externos sin su consentimiento explícito o a través de copias de seguridad de plataformas de terceros (como iCloud o Google Drive) que usted controla.",
+    "s2Title": "2. Información que recopilamos",
+    "s2Desc": "No recopilamos información de identificación personal. Podemos recopilar estadísticas de uso anónimas para mejorar el rendimiento de la aplicación y la interfaz, pero estos datos no pueden vincularse a usted ni a sus activos específicos.",
+    "s3Title": "3. Contáctenos",
+    "s3Desc": "Si tiene alguna pregunta o inquietud con respecto a esta política o la aplicación, no dude en comunicarse con nuestro equipo de soporte.",
+    "lastUpdated": "Última actualización: Marzo 2026",
+    "copyright": "© 2026 Ecosistema LifeSpan."
+  },
+  "termsOfService": {
+    "title": "Términos de Servicio",
+    "heroTitle": "Acuerdo de Uso",
+    "heroDesc": "Al usar LifeSpan, aceptas estos términos. Nuestro enfoque es proporcionar una herramienta privada, segura y útil para la gestión de tu hogar.",
+    "s1Title": "1. Uso Aceptable",
+    "s1Desc": "Aceptas usar LifeSpan para su propósito previsto: rastrear y gestionar activos. Cualquier intento de ingeniería inversa o mal uso de la aplicación está prohibido.",
+    "s2Title": "2. Almacenamiento Local y Responsabilidad",
+    "s2Desc": "LifeSpan almacena todos los datos localmente. Eres responsable de mantener tu dispositivo seguro y de cualquier pérdida de datos que pueda ocurrir debido a fallos del dispositivo o eliminación accidental.",
+    "s3Title": "3. Renuncia de Garantías",
+    "s3Desc": "La aplicación se proporciona 'tal cual'. Buscamos precisión en los cálculos, pero no nos hacemos responsables de cualquier descuido en el mantenimiento o fallo del equipo.",
+    "lastUpdated": "Última actualización: Marzo 2026",
+    "copyright": "© 2026 Ecosistema LifeSpan."
+  },
+  "addAsset": {
+    "addTitle": "Agregar nuevo artículo",
+    "editTitle": "Editar artículo",
+    "selectCategory": "SELECCIONAR CATEGORÍA",
+    "itemName": "NOMBRE DEL ARTÍCULO",
+    "namePlaceholder": "ej: Filtro de agua del refrigerador",
+    "maintenanceFreq": "FRECUENCIA DE MANTENIMIENTO",
+    "months": "Meses",
+    "assistText": "Texto de ayuda: Le recordaremos 1 semana antes de la fecha de vencimiento.",
+    "lastCompleted": "ÚLTIMA VEZ COMPLETADO",
+    "dateNotice": "La selección de la fecha está configurada actualmente en Hoy/Última fecha de registro.",
+    "notice": "Aviso",
+    "createBtn": "Crear entrada LifeSpan",
+    "saveBtn": "Guardar cambios",
+    "missingName": "Nombre faltante",
+    "invalidFreq": "Frecuencia inválida"
+  },
+  "assetDetail": {
+    "notFound": "Activo no encontrado.",
+    "industrialGrade": "GRADO INDUSTRIAL",
+    "optimalHealth": "Salud Óptima",
+    "needsAttention": "Requiere Atención",
+    "efficiencyRating": "CALIFICACIÓN DE EFICIENCIA",
+    "systemStable": "El rendimiento del sistema es estable para esta instalación.",
+    "lifecycleInsights": "Perspectivas del ciclo de vida",
+    "lastLogged": "Último registro",
+    "targetInterval": "Intervalo objetivo",
+    "days": "Días",
+    "averageLife": "Vida Promedio",
+    "years": "Años",
+    "usageDecay": "Decaimiento de Uso",
+    "last6Months": "Últimos 6 meses",
+    "trendWarning": "Advertencia de Tendencia: ",
+    "decayAccelerating": "El decaimiento se está acelerando. Considere el mantenimiento preventivo pronto.",
+    "statusLabels": {
+      "critical": "Crítico — Vencido",
+      "warning": "Necesita Atención Pronto",
+      "healthy": "Funcionando Óptimamente"
+    },
+    "lastLoggedAt": "Último registro {{time}}",
+    "nextIn": "Siguiente en {{count}} días",
+    "pastDue": "Vencido",
+    "logMaintenance": "Registrar Mantenimiento",
+    "deleteAsset": "Eliminar Activo",
+    "deleteConfirm": "¿Está seguro de que desea eliminar {{name}}?"
+  },
+  "assetCard": {
+    "critical": "CRÍTICO",
+    "overdue": "Mantenimiento atrasado",
+    "logNow": "Registrar",
+    "attention": "ATENCIÓN",
+    "dueSoon": "Pronto",
+    "logService": "Registrar Servicio",
+    "healthy": "SALUDABLE"
+  },
+  "usageChart": {
+    "usageDecay": "Decaimiento de Uso",
+    "last6Months": "Últimos 6 meses"
+  },
+  "categories": {
+    "All": "Todo",
+    "Home": "Hogar",
+    "Health": "Salud",
+    "Auto": "Auto",
+    "Pets": "Mascotas",
+    "Tech": "Tecnología",
+    "Kitchen": "Cocina",
+    "Garden": "Jardín",
+    "Self-Care": "Cuidado Personal",
+    "Sports": "Deporte",
+    "Clothes": "Ropa",
+    "Bills": "Gastos",
+    "Other": "Otro"
+  },
+  "onboarding": {
+    "skip": "Omitir",
+    "next": "Siguiente",
+    "finish": "Comenzar",
+    "step1": {
+      "title": "Bienvenido a LifeSpan",
+      "description": "No vuelvas a perder el rastro del mantenimiento de tu hogar. Te ayudamos a estar siempre un paso adelante."
+    },
+    "step2": {
+      "title": "Tu Ecosistema Principal",
+      "description": "¿Cuál es el enfoque principal de tu seguimiento?",
+      "options": {
+        "home": "Hogar y Electrodomésticos",
+        "auto": "Vehículos y Transporte",
+        "tech": "Gadgets y Hardware",
+        "all": "Todo / Multiusos"
+      }
+    },
+    "step3": {
+      "title": "Recordatorios",
+      "description": "¿Con cuánta antelación quieres recibir notificaciones?",
+      "options": {
+        "gentle": "3 Días Antes",
+        "strict": "El Mismo Día",
+        "advanced": "1 Semana Antes"
+      }
+    },
+    "complete": {
+      "title": "¡Todo Listo!",
+      "description": "Es hora de agregar tu primer activo y comenzar tu viaje hacia un ecosistema perfectamente mantenido."
+    }
+  }
+}

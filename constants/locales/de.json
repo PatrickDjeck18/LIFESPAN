@@ -1,0 +1,356 @@
+{
+  "common": {
+    "dashboard": "Dashboard",
+    "insights": "Insights",
+    "library": "Bibliothek",
+    "settings": "Einstellungen",
+    "seeAll": "Alle anzeigen",
+    "see_all": "Alle anzeigen",
+    "appName": "LifeSpan",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "delete_all": "Alles löschen",
+    "done": "Fertig",
+    "reset": "(Zurücksetzen)",
+    "remaining": "Verbleibend",
+    "logs": "Protokolle",
+    "interval": "Intervall",
+    "lifeRemaining": "Verbleibende Lebensdauer",
+    "latest": "Neueste",
+    "viewAsset": "Asset anzeigen",
+    "goBack": "Zurück",
+    "entry": "Eintrag",
+    "entries": "Einträge",
+    "maintenance": "Wartung",
+    "across": "über",
+    "all": "Alle",
+    "of": "von",
+    "avg": "Durchschn.",
+    "target": "Ziel",
+    "item": "Element",
+    "days": "Tage",
+    "totalLogs": "Gesamt-Protokolle",
+    "history": "Verlauf"
+  },
+  "subscription": {
+    "title": "LifeSpan Premium",
+    "subtitle": "Schalten Sie die unbegrenzte Asset-Verfolgung frei und sorgen Sie dafür, dass Ihr gesamtes Ökosystem für immer reibungslos läuft.",
+    "features": {
+      "unlimited": "Unbegrenzte Assets",
+      "unlimitedDesc": "Verfolgen Sie so viele Geräte, Fahrzeuge und Haushaltsgegenstände, wie Sie möchten.",
+      "lifetime": "Lebenslanger Zugriff",
+      "lifetimeDesc": "Zahlen Sie einmal und genießen Sie Premium-Funktionen für immer. Keine Abonnements.",
+      "noAds": "Werbefreies Erlebnis",
+      "noAdsDesc": "Genießen Sie ein sauberes, fokussiertes Erlebnis ohne Unterbrechungen."
+    },
+    "oneTimePurchase": "EINMALIGER KAUF",
+    "noRecurring": "Keine wiederkehrenden Gebühren. Jemals.",
+    "unlockNow": "Für {{price}} freischalten",
+    "restore": "Käufe wiederherstellen",
+    "successTitle": "Willkommen bei Premium!",
+    "successMessage": "Ihr Kauf von Lebenslangem Premium war erfolgreich. Genießen Sie die unbegrenzte Verfolgung!",
+    "errorTitle": "Kauf fehlgeschlagen",
+    "errorMessage": "Etwas ist bei Ihrem Kauf schiefgelaufen. Bitte versuchen Sie es erneut.",
+    "restoreSuccessTitle": "Käufe wiederhergestellt",
+    "restoreSuccessMessage": "Ihr Premium-Zugriff wurde erfolgreich wiederhergestellt.",
+    "restoreFailTitle": "Kein Premium gefunden",
+    "restoreFailMessage": "Wir konnten keinen aktiven Premium-Kauf für Ihr Konto finden.",
+    "activeText": "Lebenslanger Zugriff aktiv",
+    "freeText": "Limit von 2 Assets",
+    "freeTier": "Kostenlose Version",
+    "upgrade": "Upgrade"
+  },
+  "rateUs": {
+    "title": "LifeSpan genießen?",
+    "description": "Nimm dir einen Moment, um LifeSpan auf {{store}} zu bewerten. Dein Feedback hilft uns, es zu verbessern!",
+    "rateNow": "Jetzt bewerten",
+    "later": "Später erinnern",
+    "noThanks": "Nein danke",
+    "stores": {
+      "ios": "App Store",
+      "android": "Google Play Store"
+    }
+  },
+  "splash": {
+    "steps": {
+      "initializing": "Ökosysteme werden initialisiert...",
+      "calibrating": "Zeitpläne werden kalibriert...",
+      "synchronizing": "Daten werden synchronisiert...",
+      "ready": "Bereit."
+    },
+    "tagline": "Verfolgen Sie alles, was zählt"
+  },
+  "dashboard": {
+    "accessibility": {
+      "notifications": "Benachrichtigungen",
+      "resetFilter": "Filter zurücksetzen",
+      "seeAllInsights": "Alle Insights anzeigen",
+      "addAsset": "Asset hinzufügen"
+    },
+    "emptyState": {
+      "title": "Noch keine Assets",
+      "subtitle": "Starte mit der Erfassung deiner Hauswartung, indem du dein erstes Asset hinzufügst.",
+      "actionLabel": "Loslegen"
+    },
+    "morning": "Guten Morgen",
+    "afternoon": "Guten Tag",
+    "evening": "Guten Abend",
+    "night": "Guten Abend",
+    "ecosystemHealth": "Ökosystem-Gesundheit",
+    "score": "Punktzahl",
+    "status": {
+      "optimal": "Optimal",
+      "stable": "Stabil",
+      "needsCare": "Benötigt Pflege"
+    },
+    "allHealthy": "Alle erfassten Assets laufen heute reibungslos.",
+    "itemsRequireAttention_one": "{{count}} Element benötigt bald deine Aufmerksamkeit.",
+    "itemsRequireAttention_other": "{{count}} Elemente benötigen bald deine Aufmerksamkeit.",
+    "stats": {
+      "totalAssets": "Gesamt-Assets",
+      "needAttention": "Aufmerksamkeit erforderlich",
+      "critical": "Kritisch"
+    },
+    "filter": {
+      "yourAssets": "Deine Assets",
+      "criticalIssues": "Kritische Probleme",
+      "needsAttention": "Aufmerksamkeit erforderlich"
+    },
+    "alerts": {
+      "bellCritical": "Erinnerung: {{count}} Elemente sind im kritischen Status und benötigen sofortige Wartung.",
+      "bellHealthy": "Alle Systeme sind derzeit gesund. Keine sofortige Aktion erforderlich."
+    }
+  },
+  "settings": {
+    "preferences": "EINSTELLUNGEN",
+    "appearance": {
+      "title": "Aussehen",
+      "light": "Hell",
+      "dark": "Dunkel",
+      "system": "System"
+    },
+    "overview": "Übersicht",
+    "activeItems": "Aktive Elemente",
+    "totalLogs": "Gesamt-Protokolle",
+    "notifications": {
+      "title": "Benachrichtigungen",
+      "on": "Benachrichtigungen an",
+      "off": "Benachrichtigungen aus",
+      "onSub": "Du erhältst Erinnerungen",
+      "offSub": "Erinnerungen deaktiviert",
+      "remindMe": "Erinnere mich",
+      "remindMeSub": "{{count}} Tag vor dem Fälligkeitsdatum",
+      "remindMeSub_other": "{{count}} Tage vor dem Fälligkeitsdatum",
+      "remindMeModal": "Erinnere mich vorher"
+    },
+    "about": {
+      "title": "Über die App",
+      "version": "Version",
+      "rate": "LifeSpan bewerten",
+      "privacy": "Datenschutzerklärung",
+      "terms": "Nutzungsbedingungen"
+    },
+    "dangerZone": {
+      "title": "Gefahrenzone",
+      "wipe": "Lokale Daten löschen",
+      "wipeSub": "Lösche den Verlauf aller verfolgten Assets"
+    },
+    "rateAlert": {
+      "title": "LifeSpan genießen?",
+      "message": "Dein Feedback hilft uns zu wachsen und die App zu verbessern!",
+      "later": "Vielleicht später",
+      "rate": "App bewerten"
+    },
+    "clearAlert": {
+      "title": "Alle Daten löschen",
+      "message": "Dies löscht dauerhaft alle Tracking-Elemente und deinen Verlauf. Das kann nicht rückgängig gemacht werden."
+    }
+  },
+  "analytics": {
+    "systemPerformance": "SYSTEMLEISTUNG",
+    "title": "Einblicke",
+    "description": "Echtzeitanalyse deiner Wartungszyklen und vorhergesagte Effizienz-Kennzahlen.",
+    "overallEfficiency": "Gesamte Effizienz",
+    "aggregateHealth": "Gesamtgesundheitsscore über alle Assets",
+    "riskFactors": "Risikofaktoren",
+    "criticalInterventions_one": "{{count}} kritische Intervention erkannt",
+    "criticalInterventions_other": "{{count}} kritische Interventionen erkannt",
+    "critical": "Kritisch",
+    "preventiveCoverage": "Präventive Abdeckung",
+    "preventiveSub": "Assets mit >50% Gesundheit",
+    "coverage": "ABDECKUNG",
+    "assetLongevity": "Asset-Lebensdauer",
+    "predictedExtension": "Vorhergesagte Lebensdauer-Erweiterung",
+    "health": "Gesundheit",
+    "maintenancePipeline": "Wartungs-Pipeline",
+    "viewSchedule": "Gesamten Plan anzeigen",
+    "highPriority": "● HOHE PRIORITÄT - BALD ANSTEHEND",
+    "mediumPriority": "● MITTLERE PRIORITÄT - IN KÜRZE",
+    "noImminent": "Keine dringenden Aufgaben.",
+    "noUpcoming": "Keine anstehenden Aufgaben.",
+    "dueIn": "Fällig in {{count}} Tagen",
+    "dueIn_one": "Fällig in {{count}} Tag",
+    "dueIn_other": "Fällig in {{count}} Tagen",
+    "vs30DaysAgo": "im Vergleich zu vor 30 Tagen",
+    "byCategory": "Nach Kategorie",
+    "efficiencyDescription": "Basierend auf dem Verlauf",
+    "seeAll": "Alle anzeigen",
+    "pipelineDue7Days": "FÄLLIG INNERHALB VON 7 TAGEN",
+    "pipelineDue30Days": "FÄLLIG IN 8–30 TAGEN",
+    "nothingCritical": "Nichts Kritisches fällig",
+    "nothingUpcoming": "Nichts in den nächsten 30 Tagen fällig",
+    "noDataTitle": "Noch keine Daten",
+    "noDataSubtitle": "Füge dein erstes Asset hinzu, um hier Analysen zu sehen.",
+    "addAsset": "+ Asset hinzufügen"
+  },
+  "history": {
+    "title": "Der Tresor",
+    "subtitle": "Deine Wartungshistorie",
+    "searchPlaceholder": "Verlauf durchsuchen...",
+    "activityHeatmap": "Aktivitäts-Heatmap",
+    "noLogsTitle": "Noch keine Logs",
+    "noLogsSubtitle": "Deine Wartungshistorie erscheint hier",
+    "logHistory": "Protokollverlauf",
+    "thisMonth": "Dieser Monat",
+    "monthlyActivity": "Monatliche Aktivität",
+    "logsPerMonth": "Protokolle pro Monat",
+    "logFeed": "Protokoll-Feed",
+    "consistency": "Konsistenz",
+    "noMatchingLogs": "Keine passenden Protokolle",
+    "tryDifferentSearch": "Versuche eine andere Suche oder einen anderen Filter",
+    "deleteLogTitle": "Protokoll löschen",
+    "deleteLogMessage": "Diesen Wartungseintrag für \"{{name}}\" entfernen?"
+  },
+  "privacyPolicy": {
+    "title": "Datenschutzerklärung",
+    "heroTitle": "Deine Daten, deine Privatsphäre",
+    "heroDesc": "LifeSpan folgt dem Prinzip \"Local First\". Wir glauben, dass deine Wartungsprotokolle und Asset-Daten dir gehören.",
+    "s1Title": "1. Datenspeicherung",
+    "s1Desc": "Alle Asset-Daten und Wartungsprotokolle werden lokal auf deinem Gerät gespeichert. LifeSpan lädt deine persönlichen Daten nicht ohne deine ausdrückliche Zustimmung auf externe Server hoch oder über Drittanbieter-Plattform-Backups (wie iCloud oder Google Drive), die du steuerst.",
+    "s2Title": "2. Welche Informationen wir sammeln",
+    "s2Desc": "Wir sammeln keine personenbezogenen Informationen. Wir können anonyme Nutzungsstatistiken sammeln, um App-Performance und UI/UX zu verbessern, aber diese Daten können nicht zurück zu dir oder zu deinen spezifischen Assets verknüpft werden.",
+    "s3Title": "3. Kontakt",
+    "s3Desc": "Wenn du Fragen oder Bedenken zu dieser Richtlinie oder zur App hast, wende dich gerne an unser Support-Team.",
+    "lastUpdated": "Stand: März 2026",
+    "copyright": "© 2026 LifeSpan Ökosystem."
+  },
+  "termsOfService": {
+    "title": "Nutzungsbedingungen",
+    "heroTitle": "Nutzungsvereinbarung",
+    "heroDesc": "Durch die Nutzung von LifeSpan stimmen Sie diesen Bedingungen zu. Unser Fokus liegt darauf, ein privates, sicheres und hilfreiches Werkzeug für Ihr Home-Management bereitzustellen.",
+    "s1Title": "1. Zulässige Nutzung",
+    "s1Desc": "Sie erklären sich damit einverstanden, LifeSpan für den vorgesehenen Zweck zu nutzen: die Verfolgung und Verwaltung von Assets. Jeder Versuch von Reverse-Engineering oder Missbrauch der App ist untersagt.",
+    "s2Title": "2. Lokale Speicherung & Verantwortung",
+    "s2Desc": "LifeSpan schaltet alle Daten lokal. Sie sind dafür verantwortlich, Ihr Gerät sicher zu halten, und für jeden Datenverlust, der aufgrund von Gerätefehlern oder versehentlichem Löschen auftreten kann.",
+    "s3Title": "3. Haftungsausschluss",
+    "s3Desc": "Die App wird 'wie besehen' bereitgestellt. Wir streben nach Genauigkeit bei den Berechnungen, aber können nicht für Wartungsversäumnisse oder Geräteausfälle verantwortlich gemacht werden.",
+    "lastUpdated": "Stand: März 2026",
+    "copyright": "© 2026 LifeSpan Ökosystem."
+  },
+  "addAsset": {
+    "addTitle": "Neues Element hinzufügen",
+    "editTitle": "Element bearbeiten",
+    "selectCategory": "KATEGORIE WÄHLEN",
+    "itemName": "ELEMENTNAME",
+    "namePlaceholder": "z.B. Wasserfilter für den Kühlschrank",
+    "maintenanceFreq": "WARTUNGSFREQUENZ",
+    "months": "Monate",
+    "assistText": "Hilfetext: Wir erinnern dich 1 Woche vor dem Fälligkeitsdatum.",
+    "lastCompleted": "ZULETZT ABGESCHLOSSEN",
+    "dateNotice": "Datumsauswahl ist derzeit auf Heute/Letztes Log-Datum eingestellt.",
+    "notice": "Hinweis",
+    "createBtn": "LifeSpan-Eintrag erstellen",
+    "saveBtn": "Änderungen speichern",
+    "missingName": "Name fehlt",
+    "invalidFreq": "Ungültige Frequenz"
+  },
+  "assetDetail": {
+    "notFound": "Asset nicht gefunden.",
+    "industrialGrade": "INDUSTRIE-GRAD",
+    "optimalHealth": "Optimale Gesundheit",
+    "needsAttention": "Benötigt Aufmerksamkeit",
+    "efficiencyRating": "EFFIZIENZBEWERTUNG",
+    "systemStable": "Die Systemleistung ist für diese Anlage stabil.",
+    "lifecycleInsights": "Lifecycle-Insights",
+    "lastLogged": "Zuletzt protokolliert",
+    "targetInterval": "Zielintervall",
+    "days": "Tage",
+    "averageLife": "Durchschnittliche Lebensdauer",
+    "years": "Jahre",
+    "usageDecay": "Nutzungsabfall",
+    "last6Months": "Letzte 6 Monate",
+    "trendWarning": "Trend-Warnung: ",
+    "decayAccelerating": "Der Nutzungsabfall beschleunigt. Erwäge bald präventive Wartung.",
+    "statusLabels": {
+      "critical": "Kritisch — Überfällig",
+      "warning": "Benötigt bald Aufmerksamkeit",
+      "healthy": "Läuft optimal"
+    },
+    "lastLoggedAt": "Zuletzt protokolliert {{time}}",
+    "nextIn": "Nächstes in {{count}} Tagen",
+    "pastDue": "Überfällig",
+    "logMaintenance": "Wartung protokollieren",
+    "deleteAsset": "Asset löschen",
+    "deleteConfirm": "Bist du sicher, dass du {{name}} löschen möchtest?"
+  },
+  "assetCard": {
+    "critical": "KRITISCH",
+    "overdue": "Wartung überfällig",
+    "logNow": "Jetzt protokollieren",
+    "attention": "AUFMERKSAMKEIT",
+    "dueSoon": "Bald fällig",
+    "logService": "Service protokollieren",
+    "healthy": "GESUND"
+  },
+  "usageChart": {
+    "usageDecay": "Nutzungsabfall",
+    "last6Months": "Letzte 6 Monate"
+  },
+  "categories": {
+    "All": "Alle",
+    "Home": "Heim",
+    "Health": "Gesundheit",
+    "Auto": "Auto",
+    "Pets": "Haustiere",
+    "Tech": "Technik",
+    "Kitchen": "Küche",
+    "Garden": "Garten",
+    "Self-Care": "Körperpflege",
+    "Sports": "Sport",
+    "Clothes": "Kleidung",
+    "Bills": "Rechnungen",
+    "Other": "Sonstiges"
+  },
+  "onboarding": {
+    "skip": "Überspringen",
+    "next": "Weiter",
+    "finish": "Loslegen",
+    "step1": {
+      "title": "Willkommen bei LifeSpan",
+      "description": "Verlieren Sie nie wieder den Überblick über die Wartung Ihres Hauses. Wir helfen Ihnen, immer einen Schritt voraus zu sein."
+    },
+    "step2": {
+      "title": "Ihr Haupt-Ökosystem",
+      "description": "Was ist der Hauptfokus Ihrer Nachverfolgung?",
+      "options": {
+        "home": "Haus & Geräte",
+        "auto": "Fahrzeuge & Transport",
+        "tech": "Gadgets & Hardware",
+        "all": "Alles / Allesfresser"
+      }
+    },
+    "step3": {
+      "title": "Erinnerungen",
+      "description": "Wie früh sollen wir Sie benachrichtigen?",
+      "options": {
+        "gentle": "3 Tage vorher",
+        "strict": "Am selben Tag",
+        "advanced": "1 Woche vorher"
+      }
+    },
+    "complete": {
+      "title": "Alles bereit!",
+      "description": "Es ist Zeit, Ihr erstes Asset hinzuzufügen und Ihre Reise zu einem perfekt gewarteten Ökosystem zu beginnen."
+    }
+  }
+}

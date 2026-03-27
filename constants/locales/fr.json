@@ -1,0 +1,356 @@
+{
+  "common": {
+    "dashboard": "Tableau de bord",
+    "insights": "Statistiques",
+    "library": "Bibliothèque",
+    "settings": "Paramètres",
+    "seeAll": "Tout voir",
+    "see_all": "Tout voir",
+    "appName": "LifeSpan",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "delete_all": "Supprimer tout",
+    "done": "Terminé",
+    "reset": "(Réinitialiser)",
+    "remaining": "Restant",
+    "logs": "Journaux",
+    "interval": "Intervalle",
+    "lifeRemaining": "Vie Restante",
+    "latest": "Plus récent",
+    "viewAsset": "Voir l'actif",
+    "goBack": "Retour",
+    "entry": "Entrée",
+    "entries": "Entrées",
+    "maintenance": "Maintenance",
+    "across": "sur",
+    "all": "Tout",
+    "of": "de",
+    "avg": "Moy.",
+    "target": "cible",
+    "item": "article",
+    "days": "jours",
+    "totalLogs": "Total des journaux",
+    "history": "Historique"
+  },
+  "subscription": {
+    "title": "LifeSpan Premium",
+    "subtitle": "Débloquez le suivi illimité des actifs et maintenez l'ensemble de votre écosystème en bon état de fonctionnement pour toujours.",
+    "features": {
+      "unlimited": "Actifs Illimités",
+      "unlimitedDesc": "Suivez autant d'appareils, de véhicules et d'articles ménagers que vous le souhaitez.",
+      "lifetime": "Accès à Vie",
+      "lifetimeDesc": "Payez une seule fois et profitez des fonctionnalités premium pour toujours. Sans abonnement.",
+      "noAds": "Sans Publicité",
+      "noAdsDesc": "Profitez d'une expérience épurée et ciblée sans aucune interruption."
+    },
+    "oneTimePurchase": "ACHAT UNIQUE",
+    "noRecurring": "Aucun frais récurrent. Jamais.",
+    "unlockNow": "Débloquer pour {{price}}",
+    "restore": "Restaurer les Achats",
+    "successTitle": "Bienvenue dans Premium !",
+    "successMessage": "Votre achat Premium à Vie a été effectué avec succès. Profitez du suivi illimité !",
+    "errorTitle": "Échec de l'Achat",
+    "errorMessage": "Une erreur est survenue lors de votre achat. Veuillez réessayer.",
+    "restoreSuccessTitle": "Achats Restaurés",
+    "restoreSuccessMessage": "Votre accès Premium a été restauré avec succès.",
+    "restoreFailTitle": "Aucun Premium Trouvé",
+    "restoreFailMessage": "Nous n'avons trouvé aucun achat Premium actif pour votre compte.",
+    "activeText": "Accès à vie activé",
+    "freeText": "Limite de 2 actifs",
+    "freeTier": "Version Gratuite",
+    "upgrade": "Améliorer"
+  },
+  "rateUs": {
+    "title": "Vous aimez LifeSpan ?",
+    "description": "Prenez un moment pour nous noter sur {{store}}. Vos commentaires nous aident à nous améliorer !",
+    "rateNow": "Noter maintenant",
+    "later": "Me le rappeler plus tard",
+    "noThanks": "Non merci",
+    "stores": {
+      "ios": "l'App Store",
+      "android": "Google Play Store"
+    }
+  },
+  "splash": {
+    "steps": {
+      "initializing": "Initialisation des écosystèmes...",
+      "calibrating": "Calibrage des programmes...",
+      "synchronizing": "Synchronisation des données...",
+      "ready": "Prêt."
+    },
+    "tagline": "Suivez tout ce qui compte"
+  },
+  "dashboard": {
+    "accessibility": {
+      "notifications": "Notifications",
+      "resetFilter": "Réinitialiser le filtre",
+      "seeAllInsights": "Voir toutes les statistiques",
+      "addAsset": "Ajouter un actif"
+    },
+    "emptyState": {
+      "title": "Aucun actif pour le moment",
+      "subtitle": "Commencez à suivre l'entretien de votre maison en ajoutant votre premier actif.",
+      "actionLabel": "Commencer"
+    },
+    "morning": "Bonjour",
+    "afternoon": "Bon après-midi",
+    "evening": "Bonsoir",
+    "night": "Bonsoir",
+    "ecosystemHealth": "Santé de l'écosystème",
+    "score": "Score",
+    "status": {
+      "optimal": "Optimal",
+      "stable": "Stable",
+      "needsCare": "Nécessite des soins"
+    },
+    "allHealthy": "Tous les actifs suivis fonctionnent bien aujourd'hui.",
+    "itemsRequireAttention_one": "{{count}} élément nécessite bientôt votre attention.",
+    "itemsRequireAttention_other": "{{count}} éléments nécessitent bientôt votre attention.",
+    "stats": {
+      "totalAssets": "Actifs Totaux",
+      "needAttention": "Besoin d'attention",
+      "critical": "Critique"
+    },
+    "filter": {
+      "yourAssets": "Vos actifs",
+      "criticalIssues": "Problèmes critiques",
+      "needsAttention": "Besoin d'attention"
+    },
+    "alerts": {
+      "bellCritical": "Rappel : {{count}} éléments sont dans un état critique et nécessitent un entretien immédiat.",
+      "bellHealthy": "Tous les systèmes sont actuellement en bonne santé. Aucune action immédiate n'est requise."
+    }
+  },
+  "settings": {
+    "preferences": "PRÉFÉRENCES",
+    "appearance": {
+      "title": "Apparence",
+      "light": "Clair",
+      "dark": "Sombre",
+      "system": "Système"
+    },
+    "overview": "Aperçu",
+    "activeItems": "Articles Actifs",
+    "totalLogs": "Total des journaux",
+    "notifications": {
+      "title": "Notifications",
+      "on": "Notifications Activées",
+      "off": "Notifications Désactivées",
+      "onSub": "Vous recevrez des rappels",
+      "offSub": "Rappels désactivés",
+      "remindMe": "Me rappeler",
+      "remindMeSub": "{{count}} jour avant l'échéance",
+      "remindMeSub_other": "{{count}} jours avant l'échéance",
+      "remindMeModal": "Rappelle-moi avant"
+    },
+    "about": {
+      "title": "À propos de l'application",
+      "version": "Version",
+      "rate": "Noter LifeSpan",
+      "privacy": "Politique de confidentialité",
+      "terms": "Conditions de Service"
+    },
+    "dangerZone": {
+      "title": "Zone de danger",
+      "wipe": "Effacer les données locales",
+      "wipeSub": "Effacer tout l'historique des actifs"
+    },
+    "rateAlert": {
+      "title": "Vous aimez LifeSpan ?",
+      "message": "Vos commentaires nous aident à grandir et à améliorer l'application !",
+      "later": "Plus tard",
+      "rate": "Noter l'application"
+    },
+    "clearAlert": {
+      "title": "Supprimer toutes les données",
+      "message": "Cela supprimera définitivement tous vos éléments suivis et historique. Cela ne peut pas être annulé."
+    }
+  },
+  "analytics": {
+    "systemPerformance": "PERFORMANCE DU SYSTÈME",
+    "title": "Aperçus",
+    "description": "Analyse en temps réel de vos cycles de maintenance et mesures prédictives d'efficacité.",
+    "overallEfficiency": "Efficacité globale",
+    "aggregateHealth": "Score de santé global pour tous les actifs",
+    "riskFactors": "Facteurs de risque",
+    "criticalInterventions_one": "{{count}} intervention critique identifiée",
+    "criticalInterventions_other": "{{count}} interventions critiques identifiées",
+    "critical": "Crtitique",
+    "preventiveCoverage": "Couverture préventive",
+    "preventiveSub": "Actifs à plus de 50 % de santé",
+    "coverage": "COUVERTURE",
+    "assetLongevity": "Longévité des actifs",
+    "predictedExtension": "Extension de durée de vie estimée",
+    "health": "Santé",
+    "maintenancePipeline": "Calendrier de maintenance",
+    "viewSchedule": "Voir tout le calendrier",
+    "highPriority": "● HAUTE PRIORITÉ - IMMINENT",
+    "mediumPriority": "● PRIORITÉ MOYENNE - À VENIR",
+    "noImminent": "Aucune tâche imminente.",
+    "noUpcoming": "Aucune tâche à venir.",
+    "dueIn": "Dû dans {{count}} jours",
+    "dueIn_one": "Dû dans {{count}} jour",
+    "dueIn_other": "Dû dans {{count}} jours",
+    "vs30DaysAgo": "vs il y a 30 jours",
+    "byCategory": "Par Catégorie",
+    "efficiencyDescription": "Basé sur l'historique",
+    "seeAll": "Tout voir",
+    "pipelineDue7Days": "DÛ DANS 7 JOURS",
+    "pipelineDue30Days": "DÛ DANS 8–30 JOURS",
+    "nothingCritical": "Rien de critique dû",
+    "nothingUpcoming": "Rien de prévu dans 30 jours",
+    "noDataTitle": "Pas encore de données",
+    "noDataSubtitle": "Ajoutez votre premier actif pour voir les analyses ici.",
+    "addAsset": "+ Ajouter un actif"
+  },
+  "history": {
+    "title": "Le Coffre-Fort",
+    "subtitle": "Votre historique de maintenance",
+    "searchPlaceholder": "Rechercher un historique...",
+    "activityHeatmap": "Carte de chaleur d'activité",
+    "noLogsTitle": "Aucun journal",
+    "noLogsSubtitle": "Votre historique apparaîtra ici",
+    "logHistory": "Historique des Journaux",
+    "thisMonth": "Ce Mois",
+    "monthlyActivity": "Activité Mensuelle",
+    "logsPerMonth": "Journaux par mois",
+    "logFeed": "Flux de Journaux",
+    "consistency": "Régularité",
+    "noMatchingLogs": "Aucun journal correspondant",
+    "tryDifferentSearch": "Essayez une recherche ou un filtre différent",
+    "deleteLogTitle": "Supprimer le Journal",
+    "deleteLogMessage": "Supprimer cette entrée de maintenance pour \"{{name}}\"?"
+  },
+  "privacyPolicy": {
+    "title": "Politique de confidentialité",
+    "heroTitle": "Vos données, Votre vie privée",
+    "heroDesc": "LifeSpan est conçu avec une philosophie « Local First ». Nous croyons que vos journaux de maintenance et les données de vos actifs vous appartiennent.",
+    "s1Title": "1. Stockage des données",
+    "s1Desc": "Toutes les données des actifs et les journaux de maintenance sont stockés localement sur votre appareil. LifeSpan ne télécharge pas vos données personnelles vers des serveurs externes sans votre consentement explicite, ou via des sauvegardes de plateformes tierces (comme iCloud ou Google Drive) que vous contrôlez.",
+    "s2Title": "2. Informations que nous collectons",
+    "s2Desc": "Nous ne collectons pas d'informations personnellement identifiables. Nous pouvons recueillir des statistiques d'utilisation anonymes pour améliorer les performances de l'application et l'interface utilisateur, mais ces données ne peuvent pas être liées à vous ou à vos actifs spécifiques.",
+    "s3Title": "3. Nous contacter",
+    "s3Desc": "Si vous avez des questions ou des préoccupations concernant cette politique ou l'application, n'hésitez pas à contacter notre équipe d'assistance.",
+    "lastUpdated": "Dernière mise à jour : Mars 2026",
+    "copyright": "© 2026 Écosystème LifeSpan."
+  },
+  "termsOfService": {
+    "title": "Conditions de Service",
+    "heroTitle": "Accord d'Utilisation",
+    "heroDesc": "En utilisant LifeSpan, vous acceptez ces conditions. Notre objectif est de fournir un outil privé, sécurisé et utile pour la gestion de votre foyer.",
+    "s1Title": "1. Utilisation Acceptable",
+    "s1Desc": "Vous acceptez d'utiliser LifeSpan pour l'usage auquel il est destiné : le suivi et la gestion des actifs. Toute tentative d'ingénierie inverse ou d'utilisation abusive de l'application est interdite.",
+    "s2Title": "2. Stockage Local et Responsabilité",
+    "s2Desc": "LifeSpan stocke toutes les données localement. Vous êtes responsable de la sécurité de votre appareil et de toute perte de données pouvant survenir en raison d'une défaillance de l'appareil ou d'une suppression accidentelle.",
+    "s3Title": "3. Clause de Non-Responsabilité",
+    "s3Desc": "L'application est fournie 'en l'état'. Nous visons la précision dans les calculs, mais ne pouvons être tenus responsables d'un oubli de maintenance ou d'une défaillance de l'équipement.",
+    "lastUpdated": "Dernière mise à jour : Mars 2026",
+    "copyright": "© 2026 Écosystème LifeSpan."
+  },
+  "addAsset": {
+    "addTitle": "Ajouter un nouvel élément",
+    "editTitle": "Modifier l'élément",
+    "selectCategory": "SÉLECTIONNER UNE CATÉGORIE",
+    "itemName": "NOM DE L'ÉLÉMENT",
+    "namePlaceholder": "ex: Filtre à eau du réfrigérateur",
+    "maintenanceFreq": "FRÉQUENCE DE MAINTENANCE",
+    "months": "Mois",
+    "assistText": "Texte d'aide : Nous vous rappellerons 1 semaine avant la date d'échéance.",
+    "lastCompleted": "DERNIER ACHÈVEMENT",
+    "dateNotice": "La sélection de la date est actuellement configurée sur Aujourd'hui/Dernière date de journal.",
+    "notice": "Avis",
+    "createBtn": "Créer une entrée LifeSpan",
+    "saveBtn": "Sauvegarder les modifications",
+    "missingName": "Nom manquant",
+    "invalidFreq": "Fréquence invalide"
+  },
+  "assetDetail": {
+    "notFound": "Actif introuvable.",
+    "industrialGrade": "QUALITÉ INDUSTRIELLE",
+    "optimalHealth": "Santé optimale",
+    "needsAttention": "Nécessite de l'attention",
+    "efficiencyRating": "ÉVALUATION DE L'EFFICACITÉ",
+    "systemStable": "Les performances du système sont stables pour cette installation.",
+    "lifecycleInsights": "Aperçu du cycle de vie",
+    "lastLogged": "Dernier journal",
+    "targetInterval": "Intervalle cible",
+    "days": "Jours",
+    "averageLife": "Durée de vie moyenne",
+    "years": "Années",
+    "usageDecay": "Dégradation d'utilisation",
+    "last6Months": "6 derniers mois",
+    "trendWarning": "Avertissement de tendance : ",
+    "decayAccelerating": "La dégradation s'accélère. Envisagez un entretien préventif prochainement.",
+    "statusLabels": {
+      "critical": "Critique — En retard",
+      "warning": "Nécessite de l'attention bientôt",
+      "healthy": "Fonctionne de manière optimale"
+    },
+    "lastLoggedAt": "Dernière maintenance {{time}}",
+    "nextIn": "Prochaine dans {{count}} jours",
+    "pastDue": "En retard",
+    "logMaintenance": "Enregistrer la maintenance",
+    "deleteAsset": "Supprimer l'actif",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer {{name}} ?"
+  },
+  "assetCard": {
+    "critical": "CRITIQUE",
+    "overdue": "Maintenance en retard",
+    "logNow": "Enregistrer",
+    "attention": "ATTENTION",
+    "dueSoon": "Bientôt",
+    "logService": "Enregistrer un entretien",
+    "healthy": "SAIN"
+  },
+  "usageChart": {
+    "usageDecay": "Dégradation d'utilisation",
+    "last6Months": "6 derniers mois"
+  },
+  "categories": {
+    "All": "Tout",
+    "Home": "Maison",
+    "Health": "Santé",
+    "Auto": "Auto",
+    "Pets": "Animaux",
+    "Tech": "Tech",
+    "Kitchen": "Cuisine",
+    "Garden": "Jardin",
+    "Self-Care": "Soin de soi",
+    "Sports": "Sport",
+    "Clothes": "Vêtements",
+    "Bills": "Factures",
+    "Other": "Autre"
+  },
+  "onboarding": {
+    "skip": "Ignorer",
+    "next": "Suivant",
+    "finish": "Commencer",
+    "step1": {
+      "title": "Bienvenue sur LifeSpan",
+      "description": "Ne perdez plus jamais le fil de l'entretien de votre maison. Nous vous aidons à garder une longueur d'avance."
+    },
+    "step2": {
+      "title": "Votre Écosystème Principal",
+      "description": "Quel est l'objectif principal de votre suivi ?",
+      "options": {
+        "home": "Maison et Appareils",
+        "auto": "Véhicules et Transport",
+        "tech": "Gadgets et Matériel",
+        "all": "Tout / Polyvalent"
+      }
+    },
+    "step3": {
+      "title": "Rappels",
+      "description": "Combien de temps à l'avance souhaitez-vous être prévenu ?",
+      "options": {
+        "gentle": "3 Jours Avant",
+        "strict": "Le Jour Même",
+        "advanced": "1 Semaine Avant"
+      }
+    },
+    "complete": {
+      "title": "Vous Êtes Prêt !",
+      "description": "Il est temps d'ajouter votre premier actif et de commencer votre voyage vers un écosystème parfaitement entretenu."
+    }
+  }
+}

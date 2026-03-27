@@ -1,0 +1,354 @@
+{
+  "common": {
+    "dashboard": "Dashboard",
+    "insights": "Insights",
+    "library": "Library",
+    "settings": "Settings",
+    "seeAll": "See All",
+    "appName": "LifeSpan",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "delete_all": "Delete All",
+    "done": "Done",
+    "reset": "(Reset)",
+    "remaining": "Remaining",
+    "logs": "Logs",
+    "interval": "Interval",
+    "lifeRemaining": "Life Remaining",
+    "latest": "Latest",
+    "viewAsset": "View Asset",
+    "goBack": "Go back",
+    "entry": "Entry",
+    "entries": "Entries",
+    "maintenance": "Maintenance",
+    "across": "across",
+    "all": "All",
+    "see_all": "See All",
+    "of": "of",
+    "avg": "Avg",
+    "target": "target",
+    "item": "item",
+    "days": "days",
+    "totalLogs": "Total Logs",
+    "history": "History"
+  },
+  "subscription": {
+    "title": "LifeSpan Premium",
+    "subtitle": "Unlock unlimited asset tracking and keep your entire ecosystem running smoothly forever.",
+    "features": {
+      "unlimited": "Unlimited Assets",
+      "unlimitedDesc": "Track as many appliances, vehicles, and home items as you need.",
+      "lifetime": "Lifetime Access",
+      "lifetimeDesc": "Pay once and enjoy premium features forever. No subscriptions.",
+      "noAds": "Ads Free Experience",
+      "noAdsDesc": "Enjoy a clean, focused experience without any interruptions."
+    },
+    "oneTimePurchase": "ONE-TIME PURCHASE",
+    "noRecurring": "No recurring fees. Ever.",
+    "unlockNow": "Unlock for {{price}}",
+    "restore": "Restore Purchases",
+    "successTitle": "Welcome to Premium!",
+    "successMessage": "Your Lifetime Premium purchase was successful. Enjoy unlimited tracking!",
+    "errorTitle": "Purchase Failed",
+    "errorMessage": "Something went wrong with your purchase. Please try again.",
+    "restoreSuccessTitle": "Purchases Restored",
+    "restoreSuccessMessage": "Your Premium access has been successfully restored.",
+    "restoreFailTitle": "No Premium Found",
+    "restoreFailMessage": "We couldn't find an active Premium purchase for your account.",
+    "activeText": "Lifetime access active",
+    "freeText": "2 asset limit",
+    "freeTier": "Free Tier",
+    "upgrade": "Upgrade"
+  },
+  "rateUs": {
+    "title": "Enjoying LifeSpan?",
+    "description": "Take a moment to rate us on the {{store}}. Your feedback helps us improve!",
+    "rateNow": "Rate Now",
+    "later": "Remind Me Later",
+    "noThanks": "No Thanks",
+    "stores": {
+      "ios": "App Store",
+      "android": "Google Play Store"
+    }
+  },
+  "splash": {
+    "steps": {
+      "initializing": "Initializing ecosystems...",
+      "calibrating": "Calibrating schedules...",
+      "synchronizing": "Synchronizing data...",
+      "ready": "Ready."
+    },
+    "tagline": "Track everything that matters"
+  },
+  "dashboard": {
+    "accessibility": {
+      "notifications": "Notifications",
+      "resetFilter": "Reset filter",
+      "seeAllInsights": "See all insights",
+      "addAsset": "Add asset"
+    },
+    "emptyState": {
+      "title": "No assets yet",
+      "subtitle": "Start tracking your home maintenance by adding your first asset.",
+      "actionLabel": "Get Started"
+    },
+    "morning": "Good morning",
+    "afternoon": "Good afternoon",
+    "evening": "Good evening",
+    "night": "Good evening",
+    "ecosystemHealth": "Ecosystem Health",
+    "score": "Score",
+    "status": {
+      "optimal": "Optimal",
+      "stable": "Stable",
+      "needsCare": "Needs Care"
+    },
+    "allHealthy": "All tracked assets are running smoothly today.",
+    "itemsRequireAttention_one": "{{count}} item requires your attention soon.",
+    "itemsRequireAttention_other": "{{count}} items require your attention soon.",
+    "stats": {
+      "totalAssets": "Total Assets",
+      "needAttention": "Need Attention",
+      "critical": "Critical"
+    },
+    "filter": {
+      "yourAssets": "Your Assets",
+      "criticalIssues": "Critical Issues",
+      "needsAttention": "Needs Attention"
+    },
+    "alerts": {
+      "bellCritical": "Reminder: {{count}} items are in critical status and need immediate maintenance.",
+      "bellHealthy": "All systems are currently healthy. No immediate action required."
+    }
+  },
+  "settings": {
+    "preferences": "PREFERENCES",
+    "appearance": {
+      "title": "Appearance",
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "overview": "Overview",
+    "activeItems": "Active Items",
+    "totalLogs": "Total Logs",
+    "notifications": {
+      "title": "Notifications",
+      "on": "Notifications On",
+      "off": "Notifications Off",
+      "onSub": "You will receive reminders",
+      "offSub": "Reminders disabled",
+      "remindMe": "Remind me",
+      "remindMeSub": "{{count}} day before due",
+      "remindMeSub_other": "{{count}} days before due",
+      "remindMeModal": "Remind me before"
+    },
+    "about": {
+      "title": "About App",
+      "version": "Version",
+      "rate": "Rate LifeSpan",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    },
+    "dangerZone": {
+      "title": "Danger Zone",
+      "wipe": "Wipe Local Data",
+      "wipeSub": "Erase all tracked assets history"
+    },
+    "rateAlert": {
+      "title": "Enjoying LifeSpan?",
+      "message": "Your feedback helps us grow and improve the app!",
+      "later": "Maybe Later",
+      "rate": "Rate App"
+    },
+    "clearAlert": {
+      "title": "Clear All Data",
+      "message": "This will permanently delete all your tracking items and history. It cannot be undone."
+    }
+  },
+  "analytics": {
+    "systemPerformance": "SYSTEM PERFORMANCE",
+    "title": "Insights",
+    "description": "Real-time analysis of your ecosystem's maintenance cycles and predictive efficiency metrics.",
+    "overallEfficiency": "Overall Efficiency",
+    "aggregateHealth": "Aggregate health score across all assets",
+    "riskFactors": "Risk Factors",
+    "criticalInterventions_one": "{{count}} critical intervention identified",
+    "criticalInterventions_other": "{{count}} critical interventions identified",
+    "critical": "Critical",
+    "preventiveCoverage": "Preventive Coverage",
+    "preventiveSub": "Assets with >50% health",
+    "coverage": "COVERAGE",
+    "assetLongevity": "Asset Longevity",
+    "predictedExtension": "Predicted lifespan extension",
+    "health": "Health",
+    "maintenancePipeline": "Maintenance Pipeline",
+    "viewSchedule": "View Full Schedule",
+    "highPriority": "● HIGH PRIORITY - IMMINENT",
+    "mediumPriority": "● MEDIUM PRIORITY - UPCOMING",
+    "noImminent": "No imminent tasks.",
+    "noUpcoming": "No upcoming tasks.",
+    "dueIn": "Due in {{count}} days",
+    "dueIn_one": "Due in {{count}} day",
+    "dueIn_other": "Due in {{count}} days",
+    "vs30DaysAgo": "vs 30 days ago",
+    "byCategory": "By Category",
+    "efficiencyDescription": "Based on history",
+    "seeAll": "See All",
+    "pipelineDue7Days": "DUE WITHIN 7 DAYS",
+    "pipelineDue30Days": "DUE IN 8–30 DAYS",
+    "nothingCritical": "Nothing critical due",
+    "nothingUpcoming": "Nothing upcoming in 30 days",
+    "noDataTitle": "No data yet",
+    "noDataSubtitle": "Add your first asset to see analytics here.",
+    "addAsset": "+ Add Asset"
+  },
+  "history": {
+    "title": "The Vault",
+    "subtitle": "Your maintenance history",
+    "searchPlaceholder": "Search history...",
+    "activityHeatmap": "Activity Heatmap",
+    "noLogsTitle": "No logs yet",
+    "noLogsSubtitle": "Your maintenance history will appear here",
+    "logHistory": "Log History",
+    "thisMonth": "This Month",
+    "monthlyActivity": "Monthly Activity",
+    "logsPerMonth": "Logs per month",
+    "logFeed": "Log Feed",
+    "consistency": "Consistency",
+    "noMatchingLogs": "No matching logs",
+    "tryDifferentSearch": "Try a different search or filter"
+  },
+  "privacyPolicy": {
+    "title": "Privacy Policy",
+    "heroTitle": "Your Data, Your Privacy",
+    "heroDesc": "LifeSpan is designed with a \"Local First\" philosophy. We believe your maintenance logs and asset data belong to you.",
+    "s1Title": "1. Data Storage",
+    "s1Desc": "All asset data and maintenance logs are stored locally on your device. LifeSpan does not upload your personal data to any external servers without your explicit consent or through third-party platform backups (like iCloud or Google Drive) which you control.",
+    "s2Title": "2. Information We Collect",
+    "s2Desc": "We do not collect personally identifiable information. We may collect anonymous usage statistics to improve app performance and UI/UX, but this data cannot be linked back to you or your specific assets.",
+    "s3Title": "3. Contact Us",
+    "s3Desc": "If you have any questions or concerns regarding this policy or the app, please feel free to reach out to our support team.",
+    "lastUpdated": "Last Updated: March 2026",
+    "copyright": "© 2026 LifeSpan Ecosystem."
+  },
+  "termsOfService": {
+    "title": "Terms of Service",
+    "heroTitle": "Usage Agreement",
+    "heroDesc": "By using LifeSpan, you agree to these terms. Our focus is on providing a private, secure, and helpful tool for your home management.",
+    "s1Title": "1. Acceptable Use",
+    "s1Desc": "You agree to use LifeSpan for its intended purpose: tracking and managing assets. Any attempt to reverse-engineer or misuse the app is prohibited.",
+    "s2Title": "2. Local Storage & Responsibility",
+    "s2Desc": "LifeSpan stores all data locally. You are responsible for keeping your device secure and for any data loss that may occur due to device failure or accidental deletion.",
+    "s3Title": "3. Disclaimer of Warranties",
+    "s3Desc": "The app is provided 'as is'. We aim for accuracy in calculations, but cannot be held responsible for any maintenance oversight or equipment failure.",
+    "lastUpdated": "Last Updated: March 2026",
+    "copyright": "© 2026 LifeSpan Ecosystem."
+  },
+  "addAsset": {
+    "addTitle": "Add New Item",
+    "editTitle": "Edit Item",
+    "selectCategory": "SELECT CATEGORY",
+    "itemName": "ITEM NAME",
+    "namePlaceholder": "e.g. Fridge Water Filter",
+    "maintenanceFreq": "MAINTENANCE FREQUENCY",
+    "months": "Months",
+    "assistText": "Assistive Text: We'll remind you 1 week before the due date.",
+    "lastCompleted": "LAST COMPLETED",
+    "dateNotice": "Date selection is currently set to Today/Last Log Date.",
+    "notice": "Notice",
+    "createBtn": "Create LifeSpan Entry",
+    "saveBtn": "Save Changes",
+    "missingName": "Missing Name",
+    "invalidFreq": "Invalid Frequency"
+  },
+  "assetDetail": {
+    "notFound": "Asset not found.",
+    "industrialGrade": "INDUSTRIAL GRADE",
+    "optimalHealth": "Optimal Health",
+    "needsAttention": "Needs Attention",
+    "efficiencyRating": "EFFICIENCY RATING",
+    "systemStable": "System performance is stable for this facility.",
+    "lifecycleInsights": "Lifecycle Insights",
+    "lastLogged": "Last Logged",
+    "targetInterval": "Target Interval",
+    "days": "Days",
+    "averageLife": "Average Life",
+    "years": "Years",
+    "usageDecay": "Usage Decay",
+    "last6Months": "Last 6 Months",
+    "trendWarning": "Trend Warning: ",
+    "decayAccelerating": "Usage decay is accelerating. Consider preventive maintenance soon.",
+    "statusLabels": {
+      "critical": "Critical — Overdue",
+      "warning": "Needs Attention Soon",
+      "healthy": "Running Optimally"
+    },
+    "lastLoggedAt": "Last logged {{time}}",
+    "nextIn": "Next in {{count}} days",
+    "pastDue": "Past due",
+    "logMaintenance": "Log Maintenance",
+    "deleteAsset": "Delete Asset",
+    "deleteConfirm": "Are you sure you want to delete {{name}}?"
+  },
+  "assetCard": {
+    "critical": "CRITICAL",
+    "overdue": "Maintenance Overdue",
+    "logNow": "Log Now",
+    "attention": "ATTENTION",
+    "dueSoon": "Due Soon",
+    "logService": "Log Service",
+    "healthy": "HEALTHY"
+  },
+  "usageChart": {
+    "usageDecay": "Usage Decay",
+    "last6Months": "Last 6 months"
+  },
+  "categories": {
+    "All": "All",
+    "Home": "Home",
+    "Health": "Health",
+    "Auto": "Auto",
+    "Pets": "Pets",
+    "Tech": "Tech",
+    "Kitchen": "Kitchen",
+    "Garden": "Garden",
+    "Self-Care": "Self-Care",
+    "Sports": "Sports",
+    "Clothes": "Clothes",
+    "Bills": "Bills",
+    "Other": "Other"
+  },
+  "onboarding": {
+    "skip": "Skip",
+    "next": "Next",
+    "finish": "Get Started",
+    "step1": {
+      "title": "Welcome to LifeSpan",
+      "description": "Never lose track of your home's maintenance again. We help you stay ahead of the curve."
+    },
+    "step2": {
+      "title": "Your Main Ecosystem",
+      "description": "What is the primary focus of your tracking?",
+      "options": {
+        "home": "Home & Appliances",
+        "auto": "Vehicles & Transport",
+        "tech": "Gadgets & Hardware",
+        "all": "Everything / All-rounder"
+      }
+    },
+    "step3": {
+      "title": "Reminders",
+      "description": "How early should we notify you before a maintenance is due?",
+      "options": {
+        "gentle": "3 Days Before",
+        "strict": "On the Day",
+        "advanced": "1 Week Before"
+      }
+    },
+    "complete": {
+      "title": "You're All Set!",
+      "description": "Time to add your first asset and start your journey to a perfectly maintained ecosystem."
+    }
+  }
+}
