@@ -3,6 +3,7 @@ import { View, StyleSheet } from 'react-native';
 import { Asset } from '../store/useAssetStore';
 import { calculateLifeRemaining } from '../utils/calculations';
 import { AssetCard } from './AssetCard';
+import { NativeAd } from './NativeAd';
 
 interface BentoGridProps {
     assets: Asset[];
@@ -39,8 +40,11 @@ export function BentoGrid({ assets }: BentoGridProps) {
 
     return (
         <View style={styles.container}>
-            {orderedAssets.map((asset) => (
-                <AssetCard key={asset.id} asset={asset} />
+            {orderedAssets.map((asset, index) => (
+                <React.Fragment key={asset.id}>
+                    <AssetCard asset={asset} />
+                    {(index + 1) % 5 === 0 && <NativeAd />}
+                </React.Fragment>
             ))}
         </View>
     );

@@ -32,34 +32,7 @@
     "totalLogs": "Total Logs",
     "history": "History"
   },
-  "subscription": {
-    "title": "LifeSpan Premium",
-    "subtitle": "Unlock unlimited asset tracking and keep your entire ecosystem running smoothly forever.",
-    "features": {
-      "unlimited": "Unlimited Assets",
-      "unlimitedDesc": "Track as many appliances, vehicles, and home items as you need.",
-      "lifetime": "Lifetime Access",
-      "lifetimeDesc": "Pay once and enjoy premium features forever. No subscriptions.",
-      "noAds": "Ads Free Experience",
-      "noAdsDesc": "Enjoy a clean, focused experience without any interruptions."
-    },
-    "oneTimePurchase": "ONE-TIME PURCHASE",
-    "noRecurring": "No recurring fees. Ever.",
-    "unlockNow": "Unlock for {{price}}",
-    "restore": "Restore Purchases",
-    "successTitle": "Welcome to Premium!",
-    "successMessage": "Your Lifetime Premium purchase was successful. Enjoy unlimited tracking!",
-    "errorTitle": "Purchase Failed",
-    "errorMessage": "Something went wrong with your purchase. Please try again.",
-    "restoreSuccessTitle": "Purchases Restored",
-    "restoreSuccessMessage": "Your Premium access has been successfully restored.",
-    "restoreFailTitle": "No Premium Found",
-    "restoreFailMessage": "We couldn't find an active Premium purchase for your account.",
-    "activeText": "Lifetime access active",
-    "freeText": "2 asset limit",
-    "freeTier": "Free Tier",
-    "upgrade": "Upgrade"
-  },
+
   "rateUs": {
     "title": "Enjoying LifeSpan?",
     "description": "Take a moment to rate us on the {{store}}. Your feedback helps us improve!",

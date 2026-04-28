@@ -32,34 +32,7 @@
     "totalLogs": "Total des journaux",
     "history": "Historique"
   },
-  "subscription": {
-    "title": "LifeSpan Premium",
-    "subtitle": "Débloquez le suivi illimité des actifs et maintenez l'ensemble de votre écosystème en bon état de fonctionnement pour toujours.",
-    "features": {
-      "unlimited": "Actifs Illimités",
-      "unlimitedDesc": "Suivez autant d'appareils, de véhicules et d'articles ménagers que vous le souhaitez.",
-      "lifetime": "Accès à Vie",
-      "lifetimeDesc": "Payez une seule fois et profitez des fonctionnalités premium pour toujours. Sans abonnement.",
-      "noAds": "Sans Publicité",
-      "noAdsDesc": "Profitez d'une expérience épurée et ciblée sans aucune interruption."
-    },
-    "oneTimePurchase": "ACHAT UNIQUE",
-    "noRecurring": "Aucun frais récurrent. Jamais.",
-    "unlockNow": "Débloquer pour {{price}}",
-    "restore": "Restaurer les Achats",
-    "successTitle": "Bienvenue dans Premium !",
-    "successMessage": "Votre achat Premium à Vie a été effectué avec succès. Profitez du suivi illimité !",
-    "errorTitle": "Échec de l'Achat",
-    "errorMessage": "Une erreur est survenue lors de votre achat. Veuillez réessayer.",
-    "restoreSuccessTitle": "Achats Restaurés",
-    "restoreSuccessMessage": "Votre accès Premium a été restauré avec succès.",
-    "restoreFailTitle": "Aucun Premium Trouvé",
-    "restoreFailMessage": "Nous n'avons trouvé aucun achat Premium actif pour votre compte.",
-    "activeText": "Accès à vie activé",
-    "freeText": "Limite de 2 actifs",
-    "freeTier": "Version Gratuite",
-    "upgrade": "Améliorer"
-  },
+
   "rateUs": {
     "title": "Vous aimez LifeSpan ?",
     "description": "Prenez un moment pour nous noter sur {{store}}. Vos commentaires nous aident à nous améliorer !",

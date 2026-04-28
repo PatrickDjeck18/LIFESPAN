@@ -23,8 +23,7 @@ import { calculateLifeRemaining } from '../../utils/calculations';
 import { getOverallHealthStatus, calculateOverallHealth, StatusColors } from '../../constants/theme';
 import { useThemeColors } from '../../utils/theme/getThemeColors';
 import { Bell, Plus, TrendingUp, AlertTriangle, Clock, Shield, ChevronRight } from 'lucide-react-native';
-import { useSubscriptionStore } from '../../store/useSubscriptionStore';
-import { PaywallModal } from '../../components/PaywallModal';
+
 
 export default function DashboardScreen() {
   const { t } = useTranslation();
@@ -37,8 +36,6 @@ export default function DashboardScreen() {
   const scrollY = React.useRef(new Animated.Value(0)).current;
   const [filterType, setFilterType] = React.useState<'all' | 'critical' | 'attention'>('all');
   const [refreshing, setRefreshing] = React.useState(false);
-  const [showPaywall, setShowPaywall] = React.useState(false);
-  const canAddAsset = useSubscriptionStore((s) => s.canAddAsset);
   const refreshNotifications = useAssetStore((state) => state.refreshNotifications);
 
   const overallHealth = React.useMemo(() => calculateOverallHealth(assets), [assets]);
@@ -60,11 +57,7 @@ export default function DashboardScreen() {
 
   const handleAddPress = () => {
     Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
-    if (canAddAsset(assets.length)) {
-      router.push('/(modal)/add');
-    } else {
-      setShowPaywall(true);
-    }
+    router.push('/(modal)/add');
   };
 
   const onRefresh = React.useCallback(async () => {
@@ -420,7 +413,7 @@ export default function DashboardScreen() {
       >
         <Plus size={26} color="#ffffff" strokeWidth={2.5} />
       </TouchableOpacity>
-      <PaywallModal visible={showPaywall} onClose={() => setShowPaywall(false)} />
+
     </View>
   );
 }

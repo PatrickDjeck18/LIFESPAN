@@ -32,34 +32,7 @@
     "totalLogs": "Gesamt-Protokolle",
     "history": "Verlauf"
   },
-  "subscription": {
-    "title": "LifeSpan Premium",
-    "subtitle": "Schalten Sie die unbegrenzte Asset-Verfolgung frei und sorgen Sie dafür, dass Ihr gesamtes Ökosystem für immer reibungslos läuft.",
-    "features": {
-      "unlimited": "Unbegrenzte Assets",
-      "unlimitedDesc": "Verfolgen Sie so viele Geräte, Fahrzeuge und Haushaltsgegenstände, wie Sie möchten.",
-      "lifetime": "Lebenslanger Zugriff",
-      "lifetimeDesc": "Zahlen Sie einmal und genießen Sie Premium-Funktionen für immer. Keine Abonnements.",
-      "noAds": "Werbefreies Erlebnis",
-      "noAdsDesc": "Genießen Sie ein sauberes, fokussiertes Erlebnis ohne Unterbrechungen."
-    },
-    "oneTimePurchase": "EINMALIGER KAUF",
-    "noRecurring": "Keine wiederkehrenden Gebühren. Jemals.",
-    "unlockNow": "Für {{price}} freischalten",
-    "restore": "Käufe wiederherstellen",
-    "successTitle": "Willkommen bei Premium!",
-    "successMessage": "Ihr Kauf von Lebenslangem Premium war erfolgreich. Genießen Sie die unbegrenzte Verfolgung!",
-    "errorTitle": "Kauf fehlgeschlagen",
-    "errorMessage": "Etwas ist bei Ihrem Kauf schiefgelaufen. Bitte versuchen Sie es erneut.",
-    "restoreSuccessTitle": "Käufe wiederhergestellt",
-    "restoreSuccessMessage": "Ihr Premium-Zugriff wurde erfolgreich wiederhergestellt.",
-    "restoreFailTitle": "Kein Premium gefunden",
-    "restoreFailMessage": "Wir konnten keinen aktiven Premium-Kauf für Ihr Konto finden.",
-    "activeText": "Lebenslanger Zugriff aktiv",
-    "freeText": "Limit von 2 Assets",
-    "freeTier": "Kostenlose Version",
-    "upgrade": "Upgrade"
-  },
+
   "rateUs": {
     "title": "LifeSpan genießen?",
     "description": "Nimm dir einen Moment, um LifeSpan auf {{store}} zu bewerten. Dein Feedback hilft uns, es zu verbessern!",

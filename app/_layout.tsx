@@ -3,11 +3,10 @@ import '../global.css';
 import { Stack } from 'expo-router';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { StatusBar } from 'expo-status-bar';
-import { AppState, useColorScheme as useSystemColorScheme } from 'react-native';
+import { AppState, useColorScheme as useSystemColorScheme, Platform } from 'react-native';
 import { useColorScheme } from 'nativewind';
 import { requestNotificationPermissions } from '../utils/notifications';
 import { useAssetStore } from '../store/useAssetStore';
-import { useSubscriptionStore } from '../store/useSubscriptionStore';
 import { RateUsModal } from '../components/RateUsModal';
 import { FakeSplashScreen } from '../components/FakeSplashScreen';
 import * as SplashScreen from 'expo-splash-screen';
@@ -15,6 +14,19 @@ import '../utils/i18n';
 import i18n from '../utils/i18n';
 import { updateLanguage } from '../utils/i18n';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import mobileAds, { InterstitialAd, AdEventType, TestIds } from 'react-native-google-mobile-ads';
+
+// Initialize mobile ads
+mobileAds().initialize();
+
+const adUnitId = Platform.select({
+  ios: 'ca-app-pub-4253750298784159/1841382667',
+  android: 'ca-app-pub-4253750298784159/8826112934',
+})!;
+
+const interstitial = InterstitialAd.createForAdRequest(adUnitId, {
+  requestNonPersonalizedAdsOnly: true,
+});
 
 // Prevent the splash screen from auto-hiding before asset loading is complete.
 SplashScreen.preventAutoHideAsync();
@@ -70,11 +82,10 @@ export default function RootLayout() {
     setShowRateUs(false);
   };
 
-  const initializeSubscription = useSubscriptionStore((state) => state.initialize);
+
 
   useEffect(() => {
     requestNotificationPermissions();
-    initializeSubscription();
   }, []);
 
   // Refresh notifications when app comes to foreground
@@ -90,6 +101,39 @@ export default function RootLayout() {
       subscription.remove();
     };
   }, [refreshNotifications]);
+
+  // Interstitial Ad logic (every 2 minutes)
+  useEffect(() => {
+    let adInterval: NodeJS.Timeout;
+
+    const loadAd = () => {
+      interstitial.load();
+    };
+
+    const showAd = () => {
+      if (interstitial.loaded) {
+        interstitial.show();
+      } else {
+        loadAd();
+      }
+    };
+
+    const listener = interstitial.addAdEventListener(AdEventType.CLOSED, () => {
+      loadAd();
+    });
+
+    loadAd();
+
+    // Show ad every 2 minutes (120000ms)
+    adInterval = setInterval(() => {
+      showAd();
+    }, 120000);
+
+    return () => {
+      listener();
+      clearInterval(adInterval);
+    };
+  }, []);
 
   return (
     <SafeAreaProvider>

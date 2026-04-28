@@ -32,34 +32,7 @@
     "totalLogs": "Registros Totales",
     "history": "Historial"
   },
-  "subscription": {
-    "title": "LifeSpan Premium",
-    "subtitle": "Desbloquea el seguimiento ilimitado de activos y mantén todo tu ecosistema funcionando sin problemas para siempre.",
-    "features": {
-      "unlimited": "Activos Ilimitados",
-      "unlimitedDesc": "Rastrea tantos electrodomésticos, vehículos y artículos del hogar como necesites.",
-      "lifetime": "Acceso de por Vida",
-      "lifetimeDesc": "Paga una vez y disfruta de las funciones premium para siempre. Sin suscripciones.",
-      "noAds": "Sin Publicidad",
-      "noAdsDesc": "Disfruta de una experiencia limpia y enfocada sin ninguna interrupción."
-    },
-    "oneTimePurchase": "COMPRA ÚNICA",
-    "noRecurring": "Sin cargos recurrentes. Nunca.",
-    "unlockNow": "Desbloquear por {{price}}",
-    "restore": "Restaurar Compras",
-    "successTitle": "¡Bienvenido a Premium!",
-    "successMessage": "Tu compra de Premium de por Vida fue exitosa. ¡Disfruta del seguimiento ilimitado!",
-    "errorTitle": "Compra Fallida",
-    "errorMessage": "Algo salió mal con tu compra. Por favor, inténtalo de nuevo.",
-    "restoreSuccessTitle": "Compras Restauradas",
-    "restoreSuccessMessage": "Tu acceso Premium ha sido restaurado con éxito.",
-    "restoreFailTitle": "No se encontró Premium",
-    "restoreFailMessage": "No pudimos encontrar una compra Premium activa para tu cuenta.",
-    "activeText": "Acceso de por vida activo",
-    "freeText": "Límite de 2 activos",
-    "freeTier": "Nivel Gratis",
-    "upgrade": "Mejorar"
-  },
+
   "rateUs": {
     "title": "¿Disfruta de LifeSpan?",
     "description": "Tómese un momento para calificarnos en {{store}}. ¡Sus comentarios nos ayudan a mejorar!",

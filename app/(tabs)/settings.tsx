@@ -7,8 +7,6 @@ import Constants from 'expo-constants';
 import { useAssetStore } from '../../store/useAssetStore';
 import { Trash2, Info, Heart, Sparkles, Bell, ChevronRight, BellOff, Clock, Shield, Moon, Sun, Monitor, Crown, FileText } from 'lucide-react-native';
 import { useThemeColors } from '../../utils/theme/getThemeColors';
-import { useSubscriptionStore } from '../../store/useSubscriptionStore';
-import { PaywallModal } from '../../components/PaywallModal';
 import { Card } from '../../components/ui';
 
 export default function SettingsScreen() {
@@ -25,9 +23,8 @@ export default function SettingsScreen() {
   const isDark = theme.isDark;
   const insets = useSafeAreaInsets();
   const [showReminderModal, setShowReminderModal] = useState(false);
-  const [showPaywall, setShowPaywall] = useState(false);
   const appVersion = Constants.expoConfig?.version || '1.0.0';
-  const isPremium = useSubscriptionStore((s) => s.isPremium);
+
 
   const bgColor = theme.bg;
   const cardBg = isDark ? 'rgba(16, 185, 129, 0.05)' : '#eefbfa';
@@ -87,46 +84,7 @@ export default function SettingsScreen() {
           <Text style={[styles.screenTitle, { color: textPrimary }]}>{t('common.settings')}</Text>
         </View>
 
-        {/* Premium Upgrade Card - iOS Only */}
-        {Platform.OS === 'ios' && (
-          <Card
-            variant="glass"
-            bordered={false}
-            shadow="none"
-            style={[
-              styles.card,
-              { backgroundColor: isPremium ? 'rgba(245,158,11,0.08)' : cardBg, borderColor: isPremium ? 'rgba(245,158,11,0.3)' : cardBorder, borderWidth: 1 }
-            ]}
-          >
-            <View style={[styles.row, { borderBottomWidth: 0, paddingVertical: 4 }]}>
-              <View style={styles.rowLeft}>
-                <View style={[styles.miniIconBg, { backgroundColor: isPremium ? 'rgba(245,158,11,0.2)' : 'rgba(16, 185, 129, 0.15)' }]}>
-                  <Crown size={16} color={isPremium ? "#f59e0b" : "#10b981"} />
-                </View>
-                <View>
-                  <Text style={[styles.rowLabel, { color: textPrimary }]}>
-                    {isPremium ? t('subscription.title', 'LifeSpan Premium') : t('subscription.freeTier', 'Free Tier')}
-                  </Text>
-                  <Text style={[styles.rowSubLabel, { color: textSecondary, marginTop: 4 }]}>
-                    {isPremium
-                      ? t('subscription.activeText', 'Lifetime access active')
-                      : t('subscription.freeText', '4 asset limit')
-                    }
-                  </Text>
-                </View>
-              </View>
-              {!isPremium && (
-                <TouchableOpacity
-                  style={{ backgroundColor: accentColor, paddingHorizontal: 16, paddingVertical: 8, borderRadius: 16 }}
-                  activeOpacity={0.8}
-                  onPress={() => setShowPaywall(true)}
-                >
-                  <Text style={{ color: '#fff', fontSize: 13, fontWeight: '700' }}>{t('subscription.upgrade', 'Upgrade')}</Text>
-                </TouchableOpacity>
-              )}
-            </View>
-          </Card>
-        )}
+
 
         {/* Stats Card */}
         <Card variant="glass" bordered={false} shadow="none" style={[styles.card, { backgroundColor: cardBg }]}>
@@ -397,7 +355,7 @@ export default function SettingsScreen() {
         </TouchableOpacity>
       </Modal>
 
-      <PaywallModal visible={showPaywall} onClose={() => setShowPaywall(false)} />
+
     </View>
   );
 }

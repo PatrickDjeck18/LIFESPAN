@@ -32,34 +32,7 @@
     "totalLogs": "合計ログ",
     "history": "履歴"
   },
-  "subscription": {
-    "title": "LifeSpan プレミアム",
-    "subtitle": "無制限のアイテム追跡を解除し、エコシステム全体をいつまでもスムーズに維持しましょう。",
-    "features": {
-      "unlimited": "アイテム無制限",
-      "unlimitedDesc": "家電、車両、家庭用品など、必要なだけ追跡できます。",
-      "lifetime": "買い切りプラン",
-      "lifetimeDesc": "一度の支払いでプレミアム機能を永久に利用できます。サブスクリプションではありません。",
-      "noAds": "広告なし",
-      "noAdsDesc": "中断されることなく、クリーンで集中できる体験をお楽しみいただけます。"
-    },
-    "oneTimePurchase": "一括購入",
-    "noRecurring": "追加費用は一切かかりません。",
-    "unlockNow": "{{price}} で解除",
-    "restore": "購入を復元",
-    "successTitle": "プレミアムへようこそ！",
-    "successMessage": "買い切りプレミアムの購入が完了しました。無制限の追跡をお楽しみください！",
-    "errorTitle": "購入失敗",
-    "errorMessage": "購入中にエラーが発生しました。もう一度お試しください。",
-    "restoreSuccessTitle": "購入を復元しました",
-    "restoreSuccessMessage": "プレミアムアクセスが正常に復元されました。",
-    "restoreFailTitle": "プレミアムが見つかりません",
-    "restoreFailMessage": "お使いのアカウントに有効なプレミアム購入が見つかりませんでした。",
-    "activeText": "買い切りプラン利用中",
-    "freeText": "残り 2 アイテム",
-    "freeTier": "フリープラン",
-    "upgrade": "アップグレード"
-  },
+
   "rateUs": {
     "title": "LifeSpanを楽しんでいますか？",
     "description": "{{store}}で評価するのを少しだけお願いします。あなたのフィードバックが私たちの改善につながります！",
