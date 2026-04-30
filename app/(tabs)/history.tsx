@@ -15,11 +15,12 @@ import {
   calculateAverageInterval,
 } from '../../utils/calculations';
 import {
-  Search, X, ClipboardList, Trash2, ChevronRight,
+  Search, X, ClipboardList, Trash2, ChevronRight, ChevronLeft,
   Calendar, TrendingUp, Zap, CheckCircle2,
 } from 'lucide-react-native';
 import { useThemeColors } from '../../utils/theme/getThemeColors';
 import { Category } from '../../store/useAssetStore';
+import { showInterstitial } from '../../utils/ads';
 
 const CATEGORIES = [
   'All', 'Home', 'Health', 'Auto', 'Pets', 'Tech',
@@ -146,7 +147,12 @@ export default function LibraryScreen() {
     <View>
       {/* Page header */}
       <View style={styles.header}>
-        <Text style={[styles.eyebrow, { color: accent }]}>{t('common.library').toUpperCase()}</Text>
+        <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 12, marginLeft: -8 }}>
+           <TouchableOpacity onPress={() => showInterstitial(() => router.push('/(tabs)'))} style={{ padding: 8 }}>
+              <ChevronLeft size={24} color={textPrimary} strokeWidth={2.5} />
+           </TouchableOpacity>
+           <Text style={[styles.eyebrow, { color: accent, marginBottom: 0 }]}>{t('common.library').toUpperCase()}</Text>
+        </View>
         <Text style={[styles.pageTitle, { color: textPrimary }]}>{t('history.logHistory')}</Text>
         <Text style={[styles.pageSub, { color: textSecondary }]}>
           {totalLogs} {t('common.maintenance').toLowerCase()} {totalLogs === 1 ? t('common.entry').toLowerCase() : t('common.entries').toLowerCase()} {t('common.across')} {assets.length} asset{assets.length !== 1 ? 's' : ''}

@@ -20,16 +20,7 @@ import { useAssetStore, Category } from '../../store/useAssetStore';
 import { X, Info, Calendar, Check } from 'lucide-react-native';
 import { CategoryIcon } from '../../components/CategoryIcon';
 import { useTranslation } from 'react-i18next';
-import { RewardedAd, RewardedAdEventType, TestIds } from 'react-native-google-mobile-ads';
 
-const rewardedAdUnitId = Platform.select({
-  ios: 'ca-app-pub-4253750298784159/7517126039',
-  android: 'ca-app-pub-4253750298784159/5461063477',
-})!;
-
-const rewarded = RewardedAd.createForAdRequest(rewardedAdUnitId, {
-  requestNonPersonalizedAdsOnly: true,
-});
 
 const { width } = Dimensions.get('window');
 
@@ -56,35 +47,7 @@ export default function AddAssetModal() {
   );
   const [nameFocused, setNameFocused] = useState(false);
   const [freqFocused, setFreqFocused] = useState(false);
-  const [adLoaded, setAdLoaded] = useState(false);
 
-  React.useEffect(() => {
-    const unsubscribeLoaded = rewarded.addAdEventListener(RewardedAdEventType.LOADED, () => {
-      setAdLoaded(true);
-    });
-    const unsubscribeEarned = rewarded.addAdEventListener(
-      RewardedAdEventType.EARNED_REWARD,
-      reward => {
-        console.log('User earned reward of ', reward);
-      },
-    );
-    const unsubscribeClosed = rewarded.addAdEventListener(
-      RewardedAdEventType.CLOSED,
-      () => {
-        setAdLoaded(false);
-        rewarded.load();
-        router.back();
-      },
-    );
-
-    rewarded.load();
-
-    return () => {
-      unsubscribeLoaded();
-      unsubscribeEarned();
-      unsubscribeClosed();
-    };
-  }, []);
 
   const handleSave = () => {
     if (!name.trim()) return Alert.alert(t('addAsset.missingName'));
@@ -98,11 +61,7 @@ export default function AddAssetModal() {
       router.back();
     } else {
       addAsset({ name: name.trim(), category, frequencyDays: days, lastLogDate: new Date().toISOString() });
-      if (adLoaded) {
-        rewarded.show();
-      } else {
-        router.back();
-      }
+      router.back();
     }
   };
 

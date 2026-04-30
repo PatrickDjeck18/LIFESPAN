@@ -19,14 +19,7 @@ import mobileAds, { InterstitialAd, AdEventType, TestIds } from 'react-native-go
 // Initialize mobile ads
 mobileAds().initialize();
 
-const adUnitId = Platform.select({
-  ios: 'ca-app-pub-4253750298784159/1841382667',
-  android: 'ca-app-pub-4253750298784159/8826112934',
-})!;
 
-const interstitial = InterstitialAd.createForAdRequest(adUnitId, {
-  requestNonPersonalizedAdsOnly: true,
-});
 
 // Prevent the splash screen from auto-hiding before asset loading is complete.
 SplashScreen.preventAutoHideAsync();
@@ -102,38 +95,6 @@ export default function RootLayout() {
     };
   }, [refreshNotifications]);
 
-  // Interstitial Ad logic (every 2 minutes)
-  useEffect(() => {
-    let adInterval: NodeJS.Timeout;
-
-    const loadAd = () => {
-      interstitial.load();
-    };
-
-    const showAd = () => {
-      if (interstitial.loaded) {
-        interstitial.show();
-      } else {
-        loadAd();
-      }
-    };
-
-    const listener = interstitial.addAdEventListener(AdEventType.CLOSED, () => {
-      loadAd();
-    });
-
-    loadAd();
-
-    // Show ad every 2 minutes (120000ms)
-    adInterval = setInterval(() => {
-      showAd();
-    }, 120000);
-
-    return () => {
-      listener();
-      clearInterval(adInterval);
-    };
-  }, []);
 
   return (
     <SafeAreaProvider>

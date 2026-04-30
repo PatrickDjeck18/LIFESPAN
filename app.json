@@ -2,7 +2,7 @@
   "expo": {
     "name": "LifeSpan",
     "slug": "LifeSpan",
-    "version": "1.0.5",
+    "version": "1.0.8",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -15,10 +15,9 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.lifespan.tracker",
-      "buildNumber": "6",
+      "buildNumber": "9",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
-        "NSUserTrackingUsageDescription": "This identifier will be used to deliver personalized ads to you.",
         "SKAdNetworkItems": [
           {
             "SKAdNetworkIdentifier": "cstr6suwn9.skadnetwork"
@@ -35,7 +34,7 @@
       },
       "predictiveBackGestureEnabled": false,
       "package": "com.lifespan.tracker",
-      "versionCode": 6
+      "versionCode": 9
     },
     "web": {
       "bundler": "metro",
@@ -49,15 +48,13 @@
           "androidAppId": "ca-app-pub-4253750298784159~7532693041",
           "iosAppId": "ca-app-pub-4253750298784159~6406999000"
         }
-      ],
-      "expo-tracking-transparency"
+      ]
     ],
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "0f198e8d-6a79-4551-bc31-3829597fa83d"
+        "projectId": "d98298ac-f92a-498c-b4cc-a9101f1d58e4"
       }
-    },
-    "owner": "goodllc18"
+    }
   }
 }

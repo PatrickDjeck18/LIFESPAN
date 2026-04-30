@@ -26,6 +26,7 @@ import { ProgressRing } from '../../components/ProgressRing';
 import { useThemeColors } from '../../utils/theme/getThemeColors';
 import { BlurView } from 'expo-blur';
 import { UsageChart } from '../../components/UsageChart';
+import { showInterstitial } from '../../utils/ads';
 
 const { width } = Dimensions.get('window');
 
@@ -49,7 +50,7 @@ export default function AssetDetailScreen() {
     return (
       <View style={[styles.container, { backgroundColor: isDark ? '#0a0a0b' : '#f6fdf9', alignItems: 'center', justifyContent: 'center' }]}>
         <Text style={{ color: isDark ? '#fff' : '#000', fontSize: 16 }}>{t('assetDetail.notFound')}</Text>
-        <TouchableOpacity onPress={() => router.back()} style={{ marginTop: 16 }}>
+        <TouchableOpacity onPress={() => showInterstitial(() => router.back())} style={{ marginTop: 16 }}>
           <Text style={{ color: '#10b981', fontWeight: '700', fontSize: 16 }}>{t('common.goBack')}</Text>
         </TouchableOpacity>
       </View>
@@ -120,7 +121,7 @@ export default function AssetDetailScreen() {
         {
           text: t('common.delete'), style: 'destructive', onPress: () => {
             deleteAsset(asset.id);
-            router.back();
+            showInterstitial(() => router.back());
           }
         },
       ]
@@ -138,7 +139,7 @@ export default function AssetDetailScreen() {
       {/* ── Floating / blur header ── */}
       <Animated.View style={[styles.stickyHeader, { paddingTop: insets.top, opacity: headerOpacity }]}>
         <BlurView intensity={isDark ? 50 : 75} tint={isDark ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />
-        <TouchableOpacity onPress={() => router.back()} style={styles.stickyBackBtn}>
+        <TouchableOpacity onPress={() => showInterstitial(() => router.back())} style={styles.stickyBackBtn}>
           <ChevronLeft size={22} color={textPrimary} strokeWidth={2.5} />
         </TouchableOpacity>
         <Text style={[styles.stickyTitle, { color: textPrimary }]} numberOfLines={1}>{asset.name}</Text>
@@ -156,7 +157,7 @@ export default function AssetDetailScreen() {
 
         {/* ── Inline nav ── */}
         <View style={styles.inlineNav}>
-          <TouchableOpacity onPress={() => router.back()} style={[styles.navIconBtn, { backgroundColor: surfaceBg }]}>
+          <TouchableOpacity onPress={() => showInterstitial(() => router.back())} style={[styles.navIconBtn, { backgroundColor: surfaceBg }]}>
             <ChevronLeft size={22} color={textPrimary} strokeWidth={2.5} />
           </TouchableOpacity>
           <TouchableOpacity onPress={handleEdit} style={[styles.navIconBtn, { backgroundColor: surfaceBg }]}>

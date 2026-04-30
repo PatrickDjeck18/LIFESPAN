@@ -9,10 +9,9 @@ import {
   TouchableOpacity,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import {
-  BarChart3, AlertTriangle, Zap, Clock, ChevronRight,
-  Shield, CheckCircle2, TrendingUp, TrendingDown, Minus,
-} from 'lucide-react-native';
+import { useThemeColors } from '../../utils/theme/getThemeColors';
+import * as Haptics from 'expo-haptics';
+import { ChevronLeft, BarChart3, AlertTriangle, Zap, Clock, ChevronRight, Shield, CheckCircle2, TrendingUp, TrendingDown, Minus } from 'lucide-react-native';
 import { useRouter } from 'expo-router';
 import { useAssetStore } from '../../store/useAssetStore';
 import {
@@ -23,8 +22,7 @@ import {
 import { calculateOverallHealth } from '../../constants/theme';
 import { ProgressRing } from '../../components/ProgressRing';
 import { CategoryIcon } from '../../components/CategoryIcon';
-import { useThemeColors } from '../../utils/theme/getThemeColors';
-import * as Haptics from 'expo-haptics';
+import { showInterstitial } from '../../utils/ads';
 import { differenceInDays, subMonths, startOfMonth, endOfMonth, startOfDay } from 'date-fns';
 import { Category } from '../../store/useAssetStore'
 
@@ -208,7 +206,12 @@ export default function AnalyticsScreen() {
 
         {/* ── Header ── */}
         <View style={styles.header}>
-          <Text style={[styles.eyebrow, { color: '#10b981' }]}>{t('common.insights').toUpperCase()}</Text>
+          <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 12, marginLeft: -8 }}>
+             <TouchableOpacity onPress={() => showInterstitial(() => router.push('/(tabs)'))} style={{ padding: 8 }}>
+                <ChevronLeft size={24} color={textPrimary} strokeWidth={2.5} />
+             </TouchableOpacity>
+             <Text style={[styles.eyebrow, { color: '#10b981', marginBottom: 0 }]}>{t('common.insights').toUpperCase()}</Text>
+          </View>
           <Text style={[styles.screenTitle, { color: textPrimary }]}>{t('analytics.title')}</Text>
           <Text style={[styles.screenSub, { color: textSecondary }]}>
             {assets.length} asset{assets.length !== 1 ? 's' : ''} tracked · {totalLogs} {t('common.maintenance').toLowerCase()} log{totalLogs !== 1 ? 's' : ''}

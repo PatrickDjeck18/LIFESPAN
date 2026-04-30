@@ -1,6 +1,6 @@
 {
   "name": "lifespan",
-  "version": "1.0.4",
+  "version": "1.0.8",
   "main": "index.ts",
   "scripts": {
     "start": "expo start",
@@ -25,7 +25,6 @@
     "expo-router": "~55.0.7",
     "expo-splash-screen": "^55.0.12",
     "expo-status-bar": "~55.0.4",
-    "expo-tracking-transparency": "~55.0.13",
     "i18next": "^25.9.0",
     "lucide-react-native": "^0.577.0",
     "nativewind": "^4.2.3",
